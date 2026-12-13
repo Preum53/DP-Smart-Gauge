@@ -15,5 +15,4 @@ The icon is the Double P Smart Gauge logo.
 ## Why the app cannot read the gauge directly from GitHub
 Browsers block a secure (https) page from calling a plain http device on your network, so live access, log memory, firmware update and WiFi setup are only on the gauge's own page (`http://192.168.4.1`). The same page also has an "Add to Home Screen" icon if you want a shortcut to it.
 
-## Updating the app
-Replace `index.html` (and the other files you changed) in the repository, then change `CACHE = 'dp-gauge-v1'` in `sw.js` to `dp-gauge-v2` so phones download the new version.
+Enjoy :)
